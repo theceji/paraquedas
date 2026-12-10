@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "points": 167726.17,
+  "points": 168112.33,
   "kind": "spot",
   "symbol": "^BVSP",
   "source": "Yahoo Finance",
-  "asOf": "2026-12-08T21:18:00.000Z",
-  "fetchedAt": "2026-12-09T00:47:25.178Z"
+  "asOf": "2026-12-09T21:18:00.000Z",
+  "fetchedAt": "2026-12-10T05:04:45.956Z"
 }
